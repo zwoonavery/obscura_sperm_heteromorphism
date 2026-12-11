@@ -4,6 +4,8 @@
 ## ignore input files
 *.json
 *.csv
+*.nwk
+*.tsv
 analysis/intermediate/
 
 ## ignore results files
@@ -14,3 +16,4 @@ workflow/*/*/results/
 analysis/figures
 
 ## ignore large files
+*.rds
